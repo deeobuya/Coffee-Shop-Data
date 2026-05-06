@@ -3,6 +3,7 @@ Coffee Shop Sales
 ![Dashboard](coffee.jpg)
 
 **The Story**
+---
 The dashboard shows an analysis of a total revenue of $17.8K across two years, with 2023 being their best year at a total revenue of $9.1K. 
 
 Of interest;
